@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <!-- ORDER MATTERS in F#: a file can only use files listed above it -->
+  <ItemGroup>
+    <Compile Include="Types.fs" />          <!-- Member 1 -->
+    <Compile Include="QuestionBank.fs" />   <!-- Member 2 -->
+    <Compile Include="Scoring.fs" />        <!-- Member 3 -->
+    <Compile Include="QuizEngine.fs" />     <!-- Member 4 -->
+    <Compile Include="QuizForm.fs" />       <!-- Member 5 -->
+    <Compile Include="ResultsForm.fs" />    <!-- Member 6 -->
+    <Compile Include="Tests.fs" />          <!-- Member 7 -->
+    <Compile Include="Program.fs" />        <!-- Member 7 -->
+  </ItemGroup>
+
+</Project>

@@ -12,8 +12,9 @@ let createQuizForm (questions: Question list) (onFinish: QuizResult -> unit) : F
         new Form(
             Text = "F# Quiz",
             StartPosition = FormStartPosition.CenterScreen,
-            Size = Size(760, 540),
-            MinimumSize = Size(680, 480),
+            Size = Size(740, 620),
+            ClientSize = Size(720, 580),
+            MinimumSize = Size(720, 580),
             BackColor = Color.FromArgb(245, 247, 250),
             Font = new Font("Segoe UI", 10.0f),
             FormBorderStyle = FormBorderStyle.FixedSingle,

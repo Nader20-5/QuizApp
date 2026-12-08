@@ -22,7 +22,7 @@ let createResultsForm (result: QuizResult) : Form =
     let f = new Form(Text = "Quiz Results", Size = Size(720, 440), StartPosition = FormStartPosition.CenterScreen)
     let summary =
         new Label(
-            Text = $"Score: {result.Score}/{result.TotalQuestions}  ({result.Percentage:F1}%)  Grade: {result.Grade}",
+            Text = $"Score: {result.Score}/{result.TotalQuestions}  ({result.Percentage:F1}%%)  Grade: {result.Grade}",
             Font = new Font("Segoe UI", 12.0f, FontStyle.Bold),
             Location = Point(20, 15),
             AutoSize = true)
